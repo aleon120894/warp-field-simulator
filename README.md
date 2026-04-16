@@ -20,6 +20,13 @@ This project implements a **2D approximation** of such a warp field.
 
 ---
 
+## ✨ Highlights
+
+- Real-time warp field visualization
+- Interactive WASD navigation
+- Warp boost mechanics
+- Modular starfield system
+
 ## 🎥 Demo
 
 ![Warp Demo](assets/demo.gif)
@@ -60,6 +67,78 @@ The shaping function:
 f(r) = (tanh(σ(r + R)) - tanh(σ(r - R))) / (2 * tanh(σR))
 
 ---
+
+## 🎮 Controls
+
+The simulation includes real-time interactive controls:
+
+* **W / A / S / D** — move the ship
+* **SPACE** — activate warp boost
+
+---
+
+## ⚡ Warp Boost
+
+The warp boost system dynamically modifies the simulation parameters:
+
+* increases warp field intensity
+* expands the warp bubble radius
+* amplifies spatial distortion
+
+During boost:
+
+* movement speed is increased
+* the field becomes more pronounced
+* the visual effect simulates rapid spacetime deformation
+
+---
+
+## 🌌 Star Field Module
+
+The simulation includes a modular starfield system responsible for:
+
+* background rendering
+* spatial depth (parallax effect)
+* motion visualization
+
+During warp boost, stars are dynamically distorted to simulate effects similar to gravitational lensing.
+
+---
+
+## 🧠 Simulation Architecture
+
+The project is structured into independent modules:
+
+* **WarpField** — mathematical model of spacetime deformation
+* **StarField** — visual background and motion effects
+* **Main Loop** — input handling, update logic, rendering pipeline
+
+The game loop follows a standard structure:
+
+```
+Input → Update → Render
+```
+
+---
+
+## 🎯 Purpose
+
+This project is not a physically accurate implementation of general relativity, but rather an engineering-oriented simulation designed to:
+
+* explore spatial field modeling
+* visualize abstract physics concepts
+* experiment with alternative motion paradigms
+
+---
+
+## 🔮 Future Improvements
+
+* Warp tunnel visual effect
+* Particle system (geodesic approximation)
+* GPU acceleration (OpenGL)
+* Real star catalog integration
+* Advanced lensing effects
+
 
 ## ⚠️ Limitations
 

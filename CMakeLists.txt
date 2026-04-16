@@ -9,6 +9,7 @@ include_directories(${SDL2_INCLUDE_DIRS} include)
 add_executable(warp
     src/main.cpp
     src/warp_field.cpp
+    src/starfield.cpp
 )
 
 target_link_libraries(warp ${SDL2_LIBRARIES})
