@@ -8,6 +8,7 @@ double shapeFunction(double r, double R, double sigma) {
            (2.0 * tanh(sigma * R));
 }
 
+
 double warpVelocity(double r, double v_s, double R, double sigma) {
     return v_s * shapeFunction(r, R, sigma);
 }

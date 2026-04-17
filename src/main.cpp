@@ -72,13 +72,13 @@ int main() {
         shipX += velocityX;
         shipY += velocityY;
 
-        // обмеження екраном
+        // screen bounds
         if (shipX < 0) shipX = 0;
         if (shipX > WIDTH) shipX = WIDTH;
         if (shipY < 0) shipY = 0;
         if (shipY > HEIGHT) shipY = HEIGHT;
 
-        // ⭐ рух зірок (parallax)
+        // ⭐ stars move (parallax)
         stars.update(velocityX, velocityY);
 
         if (warpActive) {
@@ -93,10 +93,10 @@ int main() {
         SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
         SDL_RenderClear(renderer);
 
-        // ⭐ фон (зірки)
+        // ⭐ Background (stars)
         stars.render(renderer);
 
-        // 🌌 warp поле
+        // 🌌 warp field
         for (int x = 0; x < WIDTH; x += 2) {
             for (int y = 0; y < HEIGHT; y += 2) {
 

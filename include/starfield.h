@@ -1,6 +1,7 @@
 #pragma once
 #include <vector>
 
+
 struct Star {
     double x, y;
     double brightness;
