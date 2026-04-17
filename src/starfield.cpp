@@ -9,6 +9,7 @@ StarField::StarField(int w, int h, int count)
 }
 
 void StarField::generate(int count) {
+
     stars.clear();
     for (int i = 0; i < count; i++) {
         Star s;
@@ -20,6 +21,7 @@ void StarField::generate(int count) {
 }
 
 void StarField::update(double dx, double dy) {
+
     for (auto& s : stars) {
         s.x -= dx * s.brightness;
         s.y -= dy * s.brightness;
@@ -33,6 +35,7 @@ void StarField::update(double dx, double dy) {
 }
 
 void StarField::applyWarp(double factor) {
+
     for (auto& s : stars) {
         s.x += (s.x - width / 2) * factor;
         s.y += (s.y - height / 2) * factor;
@@ -40,6 +43,7 @@ void StarField::applyWarp(double factor) {
 }
 
 void StarField::render(void* rend) {
+    
     SDL_Renderer* renderer = static_cast<SDL_Renderer*>(rend);
 
     for (auto& s : stars) {
